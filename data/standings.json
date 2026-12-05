@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:58:47.304Z",
+  "updated": "2026-12-05T15:28:00.652Z",
   "source": "football-data.org WC",
   "groups": [
     {
@@ -293,7 +293,7 @@
         },
         {
           "name": "Curaçao",
-          "tla": "CUW",
+          "tla": "CUR",
           "crest": "https://crests.football-data.org/curacao.svg",
           "played": 3,
           "w": 0,
